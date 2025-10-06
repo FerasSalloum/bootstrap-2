@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/Style.css">
+    <link rel="stylesheet" href="./css/media.css">
+    <!-- [if lt IE 9]>
+    <script src="/js/html5shiv-printshiv.min.js"></script>
+    <script src="/js/respond.min.js"></script>
+    <![endif] -->
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- start navbar-->
+    <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+        <div class="container">
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse"
+                    data-target="#bs-example-navbar-collapse-1">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="#">Elzero <span>inc.</span></a>
+            </div>
+
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                <ul class="nav navbar-nav navbar-right">
+                    <li class="active"><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Company</a></li>
+
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Services <span
+                                class="caret"></span></a>
+                        <ul class="dropdown-menu" role="menu">
+                            <li><a href="#">programming</a></li>
+                            <li><a href="#">web design</a></li>
+                            <li><a href="#">Desktop</a></li>
+                            <li class="divider"></li>
+                            <li><a href="#">Web Hosting</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Map</a></li>
+                    <li><a href="#">contact</a></li>
+                </ul>
+            </div><!-- /.navbar-collapse -->
+        </div><!-- /.container-fluid -->
+    </nav>
+    <!-- end navbar-->
+    <!-- start carousel -->
+    <div id="slide" class="carousel slide hidden-xs" data-ride="carousel">
+        <!-- Indicators -->
+        <ol class="carousel-indicators">
+            <li data-target="#slide" data-slide-to="0" class="active"></li>
+            <li data-target="slide" data-slide-to="1"></li>
+            <li data-target="slide" data-slide-to="2"></li>
+            <li data-target="slide" data-slide-to="3"></li>
+        </ol>
+
+        <!-- Wrapper for slides -->
+        <div class="carousel-inner">
+            <div class="item active">
+                <img src="./imags/shuffle-01.jpg" alt="...">
+                <div class="carousel-caption hidden-xs">
+                    <h1>programming</h1>
+                    <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum molestias eligendi
+                        quibusdam harum error eum, in suscipit alias voluptate ducimus, ea tempore distinctio
+                        repellendus eaque. Mollitia neque maxime ut id.
+                    </p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="./imags/shuffle-04.jpg" alt="...">
+                <div class="carousel-caption hidden-xs">
+                    <h1>web design</h1>
+                    <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum molestias eligendi
+                        quibusdam harum error eum, in suscipit alias voluptate ducimus, ea tempore distinctio
+                        repellendus eaque. Mollitia neque maxime ut id.
+                    </p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="./imags/shuffle-05.jpg" alt="...">
+                <div class="carousel-caption hidden-xs">
+                    <h1>Desktop</h1>
+                    <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum molestias eligendi
+                        quibusdam harum error eum, in suscipit alias voluptate ducimus, ea tempore distinctio
+                        repellendus eaque. Mollitia neque maxime ut id.
+                    </p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="./imags/shuffle-07.jpg" alt="...">
+                <div class="carousel-caption hidden-xs">
+                    <h1>Web Hosting</h1>
+                    <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum molestias eligendi
+                        quibusdam harum error eum, in suscipit alias voluptate ducimus, ea tempore distinctio
+                        repellendus eaque. Mollitia neque maxime ut id.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <a class="left carousel-control" href="#slide" role="button" data-slide="prev">
+            <span class="glyphicon glyphicon-chevron-left"></span>
+        </a>
+        <a class="right carousel-control" href="#slide" role="button" data-slide="next">
+            <span class="glyphicon glyphicon-chevron-right"></span>
+        </a>
+    </div>
+    <!-- end carousel  -->
+    <!-- start about -->
+    <section class="about text-center">
+        <div class="container">
+            <h1 class="hidden-xs">Meet Our new Template <span>Elzero inc.</span></h1>
+            <h3 class="visible-xs">Meet Our new Template <span>Elzero inc.</span></h3>
+            <p class="lead">Hello Let Me Introduce Our Template Elzero inc. Created With All Love With
+                <strong>Bootstrap</strong> 3.2.0
+            </p>
+        </div>
+    </section>
+    <!-- end about -->
+    <!-- start features -->
+    <section class="features text-center">
+        <div class="container">
+            <h1>Our Features</h1>
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feat">
+                        <span class="glyphicon glyphicon-ok"></span>
+                        <h4>100% Responsive</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias aliquam dolores laboriosam,
+                            tempore facere omnis minus sequi, nulla dignissimos quidem sapiente recusandae aperiam
+                            quisquam saepe ullam.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feat">
+                        <span class="glyphicon glyphicon-thumbs-up"></span>
+                        <h4>Retina Ready</h4>
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Enim iusto natus autem sunt
+                            quisquam quasi quo. Dignissimos distinctio corrupti quasi pariatur aspernatur iusto, rem
+                            animi provident.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feat">
+                        <span class="glyphicon glyphicon-eye-open"></span>
+                        <h4>Awesome Display</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis aperiam minus voluptate
+                            nihil quae saepe, quidem nemo expedita eius sint. Accusamus neque delectus dolore laudantium
+                            iste?</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feat">
+                        <span class="glyphicon glyphicon-pencil"></span>
+                        <h4>Well Documented</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam at, corrupti error quod
+                            provident rem quam corporis possimus esse quaerat sequi eaque dicta officia ea maxime.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end features -->
+    <!-- start testimonials  -->
+    <section class="testimonials text-center">
+        <div class="container">
+            <h1>What our cline say </h1>
+            <div id="carousel-testimonials" class="carousel slide" data-ride="carousel">
+                <!-- Indicators -->
+                <!-- Wrapper for slides -->
+                <div class="carousel-inner">
+                    <div class="item active">
+                        <p class="lead">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum molestias eligendi
+                            quibusdam harum error eum, in suscipit alias voluptate ducimus, ea tempore distinctio
+                            repellendus eaque. Mollitia neque maxime ut id.
+                        </p>
+                        <span>Hassan Zohdy</span>
+                    </div>
+                    <div class="item">
+                        <p class="lead">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum molestias eligendi
+                            quibusdam harum error eum, in suscipit alias voluptate ducimus, ea tempore distinctio
+                            repellendus eaque. Mollitia neque maxime ut id.
+                        </p>
+                        <span>Osama Elzero</span>
+                    </div>
+                    <div class="item">
+                        <p class="lead">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum molestias eligendi
+                            quibusdam harum error eum, in suscipit alias voluptate ducimus, ea tempore distinctio
+                            repellendus eaque. Mollitia neque maxime ut id.
+                        </p>
+                        <span>Hind ragab</span>
+                    </div>
+                    <div class="item">
+                        <p class="lead">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum molestias eligendi
+                            quibusdam harum error eum, in suscipit alias voluptate ducimus, ea tempore distinctio
+                            repellendus eaque. Mollitia neque maxime ut id.
+                        </p>
+                        <span>Zahra Ahmed</span>
+                    </div>
+                </div>
+                <ol class="carousel-indicators">
+                    <li data-target="#carousel-testimonials" data-slide-to="0" class="active">
+                        <img src="./imags/avatar-01.png" alt="">
+                    </li>
+                    <li data-target="#carousel-testimonials" data-slide-to="1">
+                        <img src="./imags/avatar-02.png" alt="">
+                    </li>
+                    <li data-target="#carousel-testimonials" data-slide-to="2">
+                        <img src="./imags/avatar-03.png" alt="">
+                    </li>
+                    <li data-target="#carousel-testimonials" data-slide-to="3">
+                        <img src="./imags/avatar-04.png" alt="">
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </section>
+    <!-- end testimonials  -->
+    <!-- start price table  -->
+    <section class="price-table text-center">
+        <div class="container">
+            <h1>Our Amazing Prices</h1>
+            <div class="row">
+                <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div class="price-box">
+                        <h2 class="text-primary">Hosting</h2>
+                        <p class="center-block">40$</p>
+                        <ul class="list-unstyled">
+                            <li>space:30GB</li>
+                            <li>Email:20GB</li>
+                            <li>ips:2ip</li>
+                            <li>Databases:10</li>
+                            <li>ftp Account:5</li>
+                        </ul>
+                        <a href="" class="btn btn-primary ">Order Now</a>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div class="price-box">
+                        <h2 class="text-success">Vps</h2>
+                        <p class="center-block">50$</p>
+                        <ul class="list-unstyled">
+                            <li>space:50GB</li>
+                            <li>Email:30GB</li>
+                            <li>ips:5ip</li>
+                            <li>Databases:20</li>
+                            <li>ftp Account:10</li>
+                        </ul>
+                        <a href="" class="btn btn-success ">Order Now</a>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div class="price-box">
+                        <h2 class="text-info">Dedicated</h2>
+                        <p class="center-block">70$</p>
+                        <ul class="list-unstyled">
+                            <li>space:80GB</li>
+                            <li>Email:40GB</li>
+                            <li>ips:8ip</li>
+                            <li>Databases:30</li>
+                            <li>ftp Account:20</li>
+                        </ul>
+                        <a href="" class="btn btn-info ">Order Now</a>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div class="price-box">
+                        <h2 class="text-danger">Cloud</h2>
+                        <p class="center-block">90$</p>
+                        <ul class="list-unstyled">
+                            <li>space:90GB</li>
+                            <li>Email:50GB</li>
+                            <li>ips:10ip</li>
+                            <li>Databases:50</li>
+                            <li>ftp Account:50</li>
+                        </ul>
+                        <a href="" class="btn btn-danger ">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end price table  -->
+    <!-- sart team -->
+    <section class="our-team text-center">
+        <div class="team">
+            <div class="container">
+                <h1 class="">Meet Our Awesome Team</h1>
+                <div class="row">
+                    <div class="col-md-3 col-sm-6 col-xs-12">
+                        <div class="person">
+                            <img class="img-circle" src="./imags/team-01.png" alt="">
+                            <h3>Chris Coyier</h3>
+                            <p>this is Chris Coyier the Founder Of The Amazing Websideit Css-Trickes</p>
+                            <i class="fa-brands fa-square-google-plus fa-lg"></i>
+                            <i class="fa-brands fa-square-facebook fa-lg"></i>
+                            <i class="fa-brands fa-square-twitter fa-lg"></i>
+                            <i class="fa-brands fa-square-youtube fa-lg"></i>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-12">
+                        <div class="person">
+                            <img class="img-circle" src="./imags/team-02.png" alt="">
+                            <h3>Leah Culver</h3>
+                            <p>this is Amazing Hacker Woman With A Much Knowledge in hacking Systems</p>
+                            <i class="fa-brands fa-square-google-plus fa-lg"></i>
+                            <i class="fa-brands fa-square-facebook fa-lg"></i>
+                            <i class="fa-brands fa-square-twitter fa-lg"></i>
+                            <i class="fa-brands fa-square-youtube fa-lg"></i>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-12">
+                        <div class="person">
+                            <img class="img-circle" src="./imags/team-03.png" alt="">
+                            <h3>Stev Jobs</h3>
+                            <p>tis is MAn Who Change the world with Apple phone</p>
+                            <i class="fa-brands fa-square-google-plus fa-lg"></i>
+                            <i class="fa-brands fa-square-facebook fa-lg"></i>
+                            <i class="fa-brands fa-square-twitter fa-lg"></i>
+                            <i class="fa-brands fa-square-youtube fa-lg"></i>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-12">
+                        <div class="person">
+                            <img class="img-circle" src="./imags/team-04.png" alt="">
+                            <h3>Marissa Mayer</h3>
+                            <p>this is Amazing Hacker Woman With A Much Knowledge in hacking Systems</p>
+                            <i class="fa-brands fa-square-google-plus fa-lg"></i>
+                            <i class="fa-brands fa-square-facebook fa-lg"></i>
+                            <i class="fa-brands fa-square-twitter fa-lg"></i>
+                            <i class="fa-brands fa-square-youtube fa-lg"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end team -->
+    <!-- start suscribe -->
+    <div class="suscribe text-center">
+        <div class="container">
+            <h1>Keep in touch</h1>
+            <p class="lead">sing up for newletter dont worry about span hale it too</p>
+            <form action="" class="form-inline ">
+                <input class="form-control input-lg" type="text" placeholder="write your email">
+                <button class="btn btn-danger btn-lg"><i class="fa fa-edit"></i>subscribe</button>
+            </form>
+        </div>
+    </div>
+    <!-- end suscribe -->
+    <!-- start stats-->
+    <section class="stats text-center">
+        <div class="data">
+            <div class="container">
+                <h1>our main statistics</h1>
+                <div class="row">
+                    <div class="col-md-3 col-sm-6 col-xs-12">
+                        <div class="statsbox">
+                            <i class="fa fa-users fa-5x"></i>
+                            <p>9,550</p>
+                            <span>Satisfied Users</span>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-12">
+                        <div class="statsbox">
+                            <i class="fa fa-comments fa-5x"></i>
+                            <p>25,600</p>
+                            <span>posted Comments</span>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-12">
+                        <div class="statsbox">
+                            <i class="fa fa-suitcase fa-5x"></i>
+                            <p>3,260</p>
+                            <span>projects Done</span>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-12">
+                        <div class="statsbox">
+                            <i class="fa-solid fa-headset fa-5x"></i>
+                            <p>95,350</p>
+                            <span>Tickets Archieved</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end stats-->
+    <!-- start skills-->
+    <section class="skills">
+        <div class="container">
+            <h1 class="text-center">Our skills</h1>
+            <div class="row">
+                <div class="col-md-5">
+                    <div class="skills-progress">
+                        <div class="progress">
+                            <div class="progress-bar progress-bar-success progress-bar-striped active"
+                                role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"
+                                style="width: 80%;">
+                                Html5 / CSS3
+                            </div>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar progress-bar-danger progress-bar-striped active" role="progressbar"
+                                aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 90%;">
+                                PHP / MySQL
+                            </div>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar progress-bar-warning progress-bar-striped active"
+                                role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="70%"
+                                style="width: 80%;">
+                                javascript / jQuery
+                            </div>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar progress-bar-info progress-bar-striped active" role="progressbar"
+                                aria-valuenow="80" aria-valuemin="95" aria-valuemax="100" style="width: 95%;">
+                                wordpress
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-md-offset-1">
+                    <div class="slills-info">
+                        <h2>about the team</h2>
+                        <p class="lead">we are specialised desiging and programming team passionate about web deign and
+                            creatin digital ldeas we will transfer your ldea to a digital dream and make your wish come
+                            true</p>
+                        <button type="button" class="btn btn-primary">talk with professional</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end skills-->
+    <!-- strt contact-->
+    <section class="contact text-center">
+        <div class="data">
+            <div class="container">
+                <div class="row">
+                    <i class="fa fa-headset fa-5x"></i>
+                    <h1>tell us what you fell</h1>
+                    <p class="lead">fell free to contact us anytime</p>
+                    <form role="form">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <input class="form-control input-lg" type="text" placeholder="Username">
+                            </div>
+                            <div class="form-group">
+                                <input class="form-control input-lg" type="text" placeholder="Email">
+                            </div>
+                            <div class="form-group">
+                                <input class="form-control input-lg" type="text" placeholder="phone numper">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <textarea name="" id="" class="form-control input-lg"
+                                    placeholder="your masseg"></textarea>
+                            </div>
+                            <button type="button" class="btn btn-primary btn-lg btn-block">contact us</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end contact-->
+    <!-- start clients -->
+    <section class="clients">
+        <div class="container">
+            <div class="row">
+                <ul class="list-unstyled">
+                    <li class="col-md-2 col-xs-4"><img class="img-responsive center-block" src="./imags/tech-1.png"
+                            alt=""></li>
+                    <li class="col-md-2 col-xs-4"><img class="img-responsive center-block" src="./imags/tech-2.png"
+                            alt=""></li>
+                    <li class="col-md-2 col-xs-4"><img class="img-responsive center-block" src="./imags/tech-3.png"
+                            alt=""></li>
+                    <li class="col-md-2 col-xs-4"><img class="img-responsive center-block" src="./imags/tech-4.png"
+                            alt=""></li>
+                    <li class="col-md-2 col-xs-4"><img class="img-responsive center-block" src="./imags/tech-1.png"
+                            alt=""></li>
+                    <li class="col-md-2 col-xs-4"><img class="img-responsive center-block" src="./imags/tech-2.png"
+                            alt=""></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- end clients -->
+    <!-- start footer -->
+    <section class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="text-center">Setemap</h3>
+                    <ul class="list-unstyled three-columns">
+                        <li>Home</li>
+                        <li>About</li>
+                        <li>Company</li>
+                        <li>code</li>
+                        <li>Design</li>
+                        <li>Host</li>
+                        <li>solutions</li>
+                        <li>sitemap</li>
+                        <li>Contact</li>
+                    </ul>
+                    <ul class="list-unstyled sochial-list">
+                        <li><img src="./imags/email_icon.png" alt=""></li>
+                        <li><img src="./imags/facebook icon.png" alt=""></li>
+                        <li><img src="./imags/google plus-icon.png" alt=""></li>
+                        <li><img src="./imags/popular_icon.png" alt=""></li>
+                        <li><img src="./imags/rss_icon.png" alt=""></li>
+                        <li><img src="./imags/twitter_icon.png" alt=""></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="text-center">Latest Articles</h3>
+                    <div class="media">
+                        <a href="" class="pull-left">
+                            <img src="./imags/calcula.png" alt="" class="media-object">
+                        </a>
+                        <div class="media-body">
+                            <h4 class="media-heading">Programing</h4>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea, quae! Sed, magni.
+                        </div>
+                    </div>
+                    <div class="media">
+                        <a href="" class="pull-left">
+                            <img src="./imags/security.png" alt="">
+                        </a>
+                        <div class="media-body">
+                            <h4 class="media-heading">coding</h4>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea, quae! Sed, magni.
+                        </div>
+                    </div>
+                    <div class="media">
+                        <a href="" class="pull-left">
+                            <img src="./imags/web-network.png" alt="" class="media-object">
+                        </a>
+                        <div class="media-body">
+                            <h4 class="media-heading">web design</h4>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea, quae! Sed, magni.
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h3 class="text-center">Our Awesome Work</h3>
+                    <div class="img100">
+                        <img class="img-thumbnail" src="./imags/01.jpg" alt="">
+                        <img class="img-thumbnail" src="./imags/02.jfif" alt="">
+                        <img class="img-thumbnail" src="./imags/03.jfif" alt="">
+                        <img class="img-thumbnail" src="./imags/04.jfif" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright text-center">
+            Copyright &copy; 2014 <span>your template name</span>.inc
+        </div>
+    </section>
+    <!-- end footer -->
+    <script src="./js/jquery.js"></script>
+    <script src="./js/bootstrap.min.js"></script>
+</body>
+
+</html>
